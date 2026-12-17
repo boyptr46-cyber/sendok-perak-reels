@@ -1,0 +1,24 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Media & render outputs (stored in Google Drive, not Git)
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.zip
+work/
+assets/
+check_frames/
+ref_frames/
+
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
